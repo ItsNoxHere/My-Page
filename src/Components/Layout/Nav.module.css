@@ -1,0 +1,106 @@
+/* Navbar */
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.Page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.Page main {
+  flex: 1;
+}
+
+.Navbar nav {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 2rem;
+  padding: 1rem;
+  border-bottom: 1px solid black;
+}
+
+.Navbar li {
+  list-style: none;
+}
+
+.Navbar ul {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.Navbar a {
+  color: black;
+  text-decoration: underline;
+  font-size: 16px;
+}
+
+.Buttons {
+    display: flex;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.ButtonSignUp {
+    gap: 1rem;
+    margin-right: 1rem;
+    border-radius: 7px;
+    border: 1px solid black;
+    padding: 3px
+}
+
+.ButtonLogin {
+    gap: 1rem;
+    margin-left: 1rem;
+    border-radius: 7px;
+    border: 1px solid black;
+    padding: 3px
+}
+
+/* Footer */
+.Footer footer {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 2rem;
+    padding: 1rem;
+    border-top: 1px solid black;
+}
+
+.Footer li {
+    list-style: none;
+}
+
+.Footer ul {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+}
+
+.Footer a {
+    color: black;
+    text-decoration: underline;
+    font-size: 16px;
+}
+
+.Footer p {
+    color: black;
+    text-decoration: underline;
+    font-size: 16px;
+}
